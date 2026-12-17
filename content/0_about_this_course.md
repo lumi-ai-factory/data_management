@@ -10,6 +10,13 @@ Learn why data management matters for industrial AI and HPC (Section 1), what AI
 > [!info] 🤖✨ Use of Microsoft Copilot in Course Development
 > Microsoft Copilot was used selectively to support the creation of this course and the adaptation of existing CSC Research Data Management (RDM) learning materials for industry-specific purposes. All content was reviewed and approved by the course authors.
 
+### 👥 Course maintainers and authors
+
+**Maintainers:** Minna Ahokas, Siiri Fuchs (CSC – IT Center for Science)
+The maintainers update the course regularly, using learner feedback and new knowledge.
+**Original authors:** Minna Ahokas, Siiri Fuchs, Josefine Nordling (CSC – IT Center for Science)
+**Illustrations:** Anna-Maria Hämäläinen, Siiri Fuchs (CSC – IT Center for Science)
+
 ## 📚 How to read this course
 
 >[!note] This course is structured so you can choose your level of depth.
