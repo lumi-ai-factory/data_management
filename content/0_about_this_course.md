@@ -12,7 +12,7 @@ Learn why data management matters for industrial AI and HPC (Section 1), what AI
 
 ### 👥 Course maintainers and authors
 
-**Maintainers:** Minna Ahokas, Siiri Fuchs (CSC – IT Center for Science)
+**Maintainers:** Minna Ahokas, Siiri Fuchs (CSC – IT Center for Science). 
 The maintainers update the course regularly, using learner feedback and new knowledge.
 **Original authors:** Minna Ahokas, Siiri Fuchs, Josefine Nordling (CSC – IT Center for Science)
 **Illustrations:** Anna-Maria Hämäläinen, Siiri Fuchs (CSC – IT Center for Science)
